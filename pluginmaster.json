@@ -63,7 +63,7 @@
     "LoadRequiredState": 0,
     "CanUnloadAsync": false,
     "Punchline": "通过本地 TTC Siren 求解 NPC 与玩家幻卡对局，支持推荐牌组与对局室自动循环。",
-    "Description": "读取幻卡棋盘、手牌和规则，调用本地 TTC Siren 服务提供走子推荐、可选自动出牌、规则适配牌组推荐与一键写入卡组槽，以及九宫幻卡对局室房间内匹配自动循环。使用 /siren 打开窗口，自动选项每次加载默认关闭。",
+    "Description": "读取幻卡棋盘、手牌和规则，调用本机外部求解服务 TTC_Siren（https://github.com/AinaSnow/TTC_Siren）提供走子推荐、可选自动出牌、规则适配牌组推荐与一键写入卡组槽，以及九宫幻卡对局室房间内匹配自动循环。使用 /siren 打开窗口，自动选项每次加载默认关闭。",
     "Changelog": "0.1.9.0：扩展倒计时就绪等待至对局室大会 NPC；优化牌组推荐算法（区分 A > 9 > 8 压制力并强化四角方向分散，并行附带本地四角 9/A 均衡推荐）；保留 PvP 首手奇偶回合锁定、SS:CC 计时解析、真人暗牌顶配对手建模、对局室匹配自动循环与四大双周幻卡大赛预设。",
     "Tags": [
       "TripleTriad",
@@ -88,7 +88,7 @@
     "LoadRequiredState": 0,
     "CanUnloadAsync": false,
     "Punchline": "联动多插件收集全部 NPC 对战、商店兑换与副本/FATE 掉落幻卡。",
-    "Description": "汇总游戏内全部幻卡 NPC、商店/卡包兑换与副本/FATE 掉落来源，联动 vnavmesh、Lifestream、Questionable、SirenTriad（及 TTC Siren 配牌引擎）、AutoDuty、RotationSolverReborn、BossMod 与对话防冲突组件；提供全界面官方图鉴编号（No.X / Ex.X）展示与搜索、游戏原生幻卡包悬浮提示缺卡标注、自动开卡包与双轨自动巡航。使用 /satlas 打开主界面，/satlas stop 急停。",
+    "Description": "汇总游戏内全部幻卡 NPC、商店/卡包兑换与副本/FATE 掉落来源，需搭配本机外部求解器 TTC_Siren（https://github.com/AinaSnow/TTC_Siren）及 SirenTriad、vnavmesh、Lifestream（可选联动 Questionable、AutoDuty、RotationSolverReborn、BossMod 与对话防冲突组件）；提供全界面官方图鉴编号（No.X / Ex.X）展示与搜索、游戏原生幻卡包悬浮提示缺卡标注、自动开卡包与双轨自动巡航。使用 /satlas 打开主界面，/satlas stop 急停。",
     "Changelog": "0.1.19.0：全界面与游戏原生卡包悬浮提示新增官方图鉴编号（No.X / Ex.X）展示与编号搜索；副本轨道 Lv.80+ 支持剧情辅助器/亲信战友的副本自动走辅助/亲信、其余走解限，逐局接力且掉卡后安全退本即停；新增 7 种幻卡包缺卡汇总、原生悬浮提示缺卡标注与自动开卡包（含顺手登记新卡与智能停手策略）。",
     "Tags": [
       "TripleTriad",
