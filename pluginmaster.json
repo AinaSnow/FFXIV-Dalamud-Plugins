@@ -107,7 +107,7 @@
     "Author": "AinaSnow",
     "Name": "SMSM Native Shader Studio",
     "InternalName": "SMSM.Dalamud",
-    "AssemblyVersion": "1.12.6.0",
+    "AssemblyVersion": "1.12.7.0",
     "RepoUrl": "https://github.com/AinaSnow/smsm-ff14",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -115,7 +115,7 @@
     "CanUnloadAsync": false,
     "Punchline": "纯 Dalamud 原生 DX11 Shader 画质工作室（零外挂 DLL，支持 SSGI/SSR/电影景深/泛光/3D LUT 与天气昼夜联动）。",
     "Description": "面向《最终幻想 14》的原生 DX11 Shader 画质增强插件（r12）。无需 3DMigoto、不劫持 DirectComposition、完整兼容 Dalamud 外部窗口与热重载。内置原版 6 项 SMSM 着色器改进（色调映射/去色带抖动/自适应锐化/太阳光束/法线细节阴影），并新增半分辨率 Compute SSGI 全局光照与接触 SSAO、3D 摄影棚补光与轮廓光、3D 深度高度雾、雨天自动联动 Compute SSR 湿地反射、全分辨率物理电影景深（点击对焦与锁定目标追焦）、1/4 分辨率物理泛光与变形镜头眩光、胶片调色、.cube 3D LUT、A/B 分屏对比、官方四时预设与分享码。输入 /smsm 打开控制面板。",
-    "Changelog": "r12.6 (1.12.6.0)：3D 摄影棚补光与电影轮廓光新增「绑定自身角色 / 绑定当前目标物体」3D 球心跟随模式（拉远镜头不灭灯、不误照前景墙体），以及「锁定世界方向 / 自动追踪艾欧泽亚太阳月光 (ET)」轮廓光追踪模式。",
+    "Changelog": "r12.7 (1.12.7.0)：修复昼夜/天气自动切换预设或导入分享码时覆盖「场景自动切换」（进本关阴影/关 SSGI/旁路原版等）、灯光绑定/追踪模式、景深偏好与本地 LUT 路径等个人全局设置的问题。",
     "Tags": [
       "Graphics",
       "Shader",
@@ -127,11 +127,11 @@
       "LUT",
       "SMSM"
     ],
-    "LastUpdate": 1797802260,
+    "LastUpdate": 1797852620,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/AinaSnow/smsm-ff14/releases/download/r12.6/SMSM.Dalamud-1.12.6.0.zip",
-    "DownloadLinkUpdate": "https://github.com/AinaSnow/smsm-ff14/releases/download/r12.6/SMSM.Dalamud-1.12.6.0.zip",
-    "DownloadLinkTesting": "https://github.com/AinaSnow/smsm-ff14/releases/download/r12.6/SMSM.Dalamud-1.12.6.0.zip"
+    "DownloadLinkInstall": "https://github.com/AinaSnow/smsm-ff14/releases/download/r12.7/SMSM.Dalamud-1.12.7.0.zip",
+    "DownloadLinkUpdate": "https://github.com/AinaSnow/smsm-ff14/releases/download/r12.7/SMSM.Dalamud-1.12.7.0.zip",
+    "DownloadLinkTesting": "https://github.com/AinaSnow/smsm-ff14/releases/download/r12.7/SMSM.Dalamud-1.12.7.0.zip"
   }
 ]
