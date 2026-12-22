@@ -13,7 +13,7 @@ https://raw.githubusercontent.com/AinaSnow/FFXIV-Dalamud-Plugins/main/pluginmast
 | Party Marker Party List | 0.2.0 | [Source and releases](https://github.com/AinaSnow/PartyMarkerPartyList) |
 | XIVChatNext Server | 1.9.0 | [Source and releases](https://github.com/AinaSnow/XIVChatNext) · [Client guide](https://ainasnow.github.io/XIVChatNext-site/guide.html) |
 | Siren Triad · 幻卡助手 | 0.1.9.0 | [Source and releases](https://github.com/AinaSnow/SirenTriad) · [External solver (TTC_Siren)](https://github.com/AinaSnow/TTC_Siren) |
-| Siren Atlas · 幻卡全图鉴编排器 | 0.1.19.0 | [Source and releases](https://github.com/AinaSnow/SirenAtlas) · [External solver (TTC_Siren)](https://github.com/AinaSnow/TTC_Siren) |
+| Siren Atlas · 幻卡全图鉴编排器 | 0.1.20.0 | [Source and releases](https://github.com/AinaSnow/SirenAtlas) · [External solver (TTC_Siren)](https://github.com/AinaSnow/TTC_Siren) |
 | SMSM Native Shader Studio | 1.12.7.0 (r12.7) | [Source and releases](https://github.com/AinaSnow/smsm-ff14) |
 
 XIVChat Next pairs with desktop client 1.3.7. Its install, update and testing download links point to the same stable release. New plugin configurations default to English.
@@ -31,7 +31,7 @@ This is a third-party repository. Its entries are not reviewed by the official D
 | Party Marker Party List | 0.2.0 | [源码与发布](https://github.com/AinaSnow/PartyMarkerPartyList) |
 | XIVChatNext Server | 1.9.0 | [源码与发布](https://github.com/AinaSnow/XIVChatNext) · [客户端指南](https://ainasnow.github.io/XIVChatNext-site/zh/guide.html) |
 | Siren Triad · 幻卡助手 | 0.1.9.0 | [源码与发布](https://github.com/AinaSnow/SirenTriad) · [外部求解器 (TTC_Siren)](https://github.com/AinaSnow/TTC_Siren) |
-| Siren Atlas · 幻卡全图鉴编排器 | 0.1.19.0 | [源码与发布](https://github.com/AinaSnow/SirenAtlas) · [外部求解器 (TTC_Siren)](https://github.com/AinaSnow/TTC_Siren) |
+| Siren Atlas · 幻卡全图鉴编排器 | 0.1.20.0 | [源码与发布](https://github.com/AinaSnow/SirenAtlas) · [外部求解器 (TTC_Siren)](https://github.com/AinaSnow/TTC_Siren) |
 | SMSM Native Shader Studio | 1.12.7.0 (r12.7) | [源码与发布](https://github.com/AinaSnow/smsm-ff14) |
 
 XIVChat Next 请搭配 1.3.7 客户端使用。安装、更新和测试下载地址均指向同一正式版本，插件新配置默认英文。
